@@ -1309,8 +1309,8 @@
     "slug": "transparency",
     "title": "Transparency & Updates | Apps for Change",
     "description": "Apps for Change governance documents, policies, IRS filing requests, and organizational updates.",
-    "label": "Transparency & Updates",
-    "headline": "Transparency",
+    "label": "",
+    "headline": "Transparency & Updates",
     "body": "Governance documents, policies, and organizational updates.",
     "sections": [
       {
@@ -1331,7 +1331,7 @@
         ]
       },
       {
-        "heading": "Governance Documents",
+        "heading": "Policies",
         "blocks": [
           {
             "type": "documents",
@@ -1353,7 +1353,17 @@
                 "text": "How our apps collect, store, and protect your information.",
                 "href": "/documents/afc-privacy-policy.pdf",
                 "format": "PDF"
-              },
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Plans and impact",
+        "blocks": [
+          {
+            "type": "documents",
+            "documents": [
               {
                 "title": "Business Plan Summary",
                 "text": "Funder-facing business plan.",
@@ -1383,25 +1393,11 @@
         ]
       },
       {
-        "heading": "Bylaws",
+        "heading": "Request a document",
         "blocks": [
           {
             "type": "p",
-            "text": "To request a copy of any document, email info@appsforchange.org."
-          },
-          {
-            "type": "link",
-            "text": "Request a document",
-            "href": "mailto:info@appsforchange.org?subject=Document%20request"
-          }
-        ]
-      },
-      {
-        "heading": "IRS Filings",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "To request a copy of any document, email info@appsforchange.org."
+            "text": "Our bylaws and IRS filings, including our IRS determination letter, are available on request. Email info@appsforchange.org."
           },
           {
             "type": "link",
@@ -1415,19 +1411,19 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Last updated: November 2026"
+            "text": "Last updated: December 2026"
           },
           {
             "type": "list",
             "items": [
-              "Want to test early? Private tester spots are opening for upcoming apps. Email info@appsforchange.org.",
-              "Google Ad Grants. AFC was approved for Google Ad Grants. (11/26)",
-              "Four apps in beta. Advocate’s Compass, Goal Getter, Care About You, and Beat the Craving are all in development and testing. (10/26)",
-              "2027 launches. Advocate’s Compass launches first, followed by Goal Getter, Care About You, and Beat the Craving. (10/26)",
-              "Town halls begin in 2027. Our quarterly virtual town halls start in Q1 2027. Each one will preview an app and gather your ideas. To get an invite, email sam@appsforchange.org. (10/26)",
-              "Google for Nonprofits. AFC was approved for Google for Nonprofits. (9/26)",
-              "EIN received. (2/26)",
-              "IRS determination letter received. (2/26)"
+              "Town hall dates set. Our 2027 quarterly virtual town halls are January 19, April 20, July 20, and October 19. Each one previews an app and gathers your ideas. To get an invite, email sam@appsforchange.org. (Dec 2026)",
+              "Google Ad Grants. AFC was approved for Google Ad Grants. (Nov 2026)",
+              "Measurement plan published. Our Measurement and Evaluation Plan and Impact Measures explain how we’ll track each app’s reach, use, and outcomes. (Oct 2026)",
+              "Four apps in development. Advocate’s Compass, Goal Getter, Care About You, and Beat the Craving are all in development and testing. (Oct 2026)",
+              "2027 launch schedule. Advocate’s Compass launches first, in April, followed by Goal Getter in mid-September, Care About You by November 13, and Beat the Craving in early December. (Oct 2026)",
+              "Google for Nonprofits. AFC was approved for Google for Nonprofits. (Sep 2026)",
+              "EIN received. (Feb 2026)",
+              "IRS determination letter received. (Feb 2026)"
             ]
           }
         ]
