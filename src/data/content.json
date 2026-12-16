@@ -1397,8 +1397,11 @@
             "type": "list",
             "items": [
               "Launch all four apps on the Apple App Store and Google Play",
-              "Begin quarterly virtual town halls in early 2027",
-              "Hold at least three community focus groups"
+              "Reach 1,000 downloads across our live apps (stretch goal: 2,500)",
+              "Hold four quarterly virtual town halls, starting in January",
+              "Hold four community focus groups, one for each app",
+              "Have disabled testers review each app before it launches",
+              "Form two partnerships, one with a recovery organization and one with a disability advocacy organization"
             ]
           }
         ]
@@ -1408,7 +1411,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "We'll report on apps launched, people using the apps, town halls held, and community ideas brought to the Board and built into the apps. We report totals only, never anyone's personal entries."
+            "text": "We track each app's reach, use, and one core outcome, such as feeling prepared for meetings or managing cravings. We review the numbers with our Board every quarter and publish an annual impact report starting in 2028. We report totals only, never anyone's personal entries."
           },
           {
             "type": "documents",
