@@ -1054,11 +1054,29 @@
   {
     "slug": "town-halls",
     "title": "Quarterly Community Town Halls | Apps for Change",
-    "description": "Starting in early 2027, join our free quarterly virtual town halls to preview new features, share app ideas, and help shape what we build.",
+    "description": "Join our free quarterly virtual town halls, starting February 17, 2027, to preview new features, share app ideas, and help shape what we build.",
     "headline": "You help decide what we build.",
-    "body": "Starting in early 2027, we'll host a free virtual town hall every quarter. It's your chance to see what's coming, share your ideas, and talk directly with the people building the apps.",
+    "body": "Starting February 17, 2027, we'll host a free virtual town hall every quarter. It's your chance to see what's coming, share your ideas, and talk directly with the people building the apps.",
     "label": "",
     "sections": [
+      {
+        "heading": "2027 dates",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "All town halls are on Wednesdays, from 7 to 8 p.m. Central Time, on Google Meet."
+          },
+          {
+            "type": "list",
+            "items": [
+              "February 17",
+              "May 19",
+              "August 18",
+              "November 17"
+            ]
+          }
+        ]
+      },
       {
         "heading": "What happens at a town hall",
         "blocks": [
@@ -1088,7 +1106,7 @@
             "type": "list",
             "items": [
               "Email sam@appsforchange.org with \"Town Hall\" in the subject line.",
-              "We'll send you the date and a Google Meet link.",
+              "We'll send you the Google Meet link.",
               "Join from your phone or computer."
             ]
           },
@@ -1128,7 +1146,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Our free quarterly virtual town halls start in early 2027. Bring your questions and ideas."
+            "text": "Our free quarterly virtual town halls start Wednesday, February 17, 2027, from 7 to 8 p.m. Central Time. Bring your questions and ideas."
           },
           {
             "type": "link",
@@ -1369,7 +1387,7 @@
             "type": "list",
             "items": [
               "Free forever, by design. We're a nonprofit with no owners, so we have no reason to sell data, show ads, or upsell. The promise is built into our structure.",
-              "Shaped by the people we serve. Our bylaws require that input from our quarterly community town halls, starting in early 2027, goes to our Board.",
+              "Shaped by the people we serve. Our bylaws require that input from our quarterly community town halls, starting February 17, 2027, goes to our Board.",
               "Grounded in human services. Our founder brings years of experience in Minnesota human services, working alongside people navigating disability and recovery.",
               "Lean and practical. Free apps cost very little to share with one more person, so support goes further. We grow through community and referrals, not paid ads."
             ]
@@ -1398,7 +1416,7 @@
             "items": [
               "Launch all four apps on the Apple App Store and Google Play",
               "Reach 1,000 downloads across our live apps (stretch goal: 2,500)",
-              "Hold four quarterly virtual town halls, starting in January",
+              "Hold four quarterly virtual town halls, starting February 17",
               "Hold four community focus groups, one for each app",
               "Have disabled testers review each app before it launches",
               "Form two partnerships, one with a recovery organization and one with a disability advocacy organization"
@@ -1575,7 +1593,7 @@
           {
             "type": "list",
             "items": [
-              "Town hall dates set. Our 2027 quarterly virtual town halls are January 19, April 20, July 20, and October 19. Each one previews an app and gathers your ideas. To get an invite, email sam@appsforchange.org. (Dec 2026)",
+              "Town hall dates set. Our 2027 quarterly virtual town halls are Wednesdays, February 17, May 19, August 18, and November 17, from 7 to 8 p.m. Central Time on Google Meet. Each one previews an app and gathers your ideas. To get the Meet link, email sam@appsforchange.org. (Dec 2026)",
               "Google Ad Grants. AFC was approved for Google Ad Grants. (Nov 2026)",
               "Measurement plan published. Our Measurement and Evaluation Plan and Impact Measures explain how we’ll track each app’s reach, use, and outcomes. (Oct 2026)",
               "Four apps in development. Advocate’s Compass, Goal Getter, Care About You, and Beat the Craving are all in development and testing. (Oct 2026)",
