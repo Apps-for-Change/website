@@ -30,7 +30,7 @@
           {
             "type": "link",
             "text": "Get launch updates",
-            "href": "mailto:info@appsforchange.org?subject=Launch%20updates"
+            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates"
           }
         ]
       }
@@ -1549,7 +1549,7 @@
           {
             "type": "faq-link",
             "text": "All four apps are coming to iPhone and Android in 2027. Get launch updates",
-            "href": "mailto:info@appsforchange.org?subject=Launch%20updates",
+            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates",
             "question": "When can I download the apps?"
           },
           {

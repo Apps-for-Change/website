@@ -23,7 +23,7 @@ const { sections } = Astro.props;
     {block.type === 'faq' && <details><summary>{block.question}</summary><p>{block.text}</p></details>}
     {block.type === 'table' && <div class="table-scroll" tabindex="0" role="region" aria-label={section.heading}><table><caption class="sr-only">{section.heading}</caption><thead><tr>{block.headers?.map(h => <th scope="col">{h}</th>)}</tr></thead><tbody>{block.rows?.map(row => <tr>{row.map(cell => <td>{cell}</td>)}</tr>)}</tbody></table></div>}
     {block.type === 'documents' && <ul class="document-list">{block.documents?.map(doc => <li><a class="content-link" href={doc.href} download={doc.format === 'PDF' ? '' : undefined}>{doc.title}</a> <span class="document-format">({doc.format})</span><p>{doc.text}</p></li>)}</ul>}
-    {block.type === 'apps' && <AppGrid />}
+    {block.type === 'apps' && <AppGrid showIntro={false} />}
     {block.type === 'donate' && <DonateSection />}
     {block.type === 'crisis' && <CrisisBox />}
   </>)}
