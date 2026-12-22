@@ -451,11 +451,11 @@
     "actions": [
       {
         "text": "Get launch updates",
-        "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Beat%20the%20Craving"
+        "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Beat%20the%20Craving"
       },
       {
         "text": "Become a private tester",
-        "href": "mailto:info@appsforchange.org?subject=Private%20Tester%3A%20Beat%20the%20Craving",
+        "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Beat%20the%20Craving",
         "secondary": true
       }
     ],
@@ -628,7 +628,7 @@
           {
             "type": "link",
             "text": "Invite me to test",
-            "href": "mailto:info@appsforchange.org?subject=Private%20Tester%3A%20Beat%20the%20Craving"
+            "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Beat%20the%20Craving"
           },
           {
             "type": "h3",
@@ -641,7 +641,7 @@
           {
             "type": "link",
             "text": "I'm interested",
-            "href": "mailto:info@appsforchange.org?subject=Focus%20Group%3A%20Beat%20the%20Craving"
+            "href": "mailto:sam@appsforchange.org?subject=Focus%20Group%3A%20Beat%20the%20Craving"
           },
           {
             "type": "h3",
@@ -654,7 +654,7 @@
           {
             "type": "link",
             "text": "Tell me when it launches",
-            "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Beat%20the%20Craving"
+            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Beat%20the%20Craving"
           }
         ]
       },
