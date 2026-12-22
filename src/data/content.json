@@ -1156,7 +1156,7 @@
           {
             "type": "link",
             "text": "Send an idea",
-            "href": "mailto:info@appsforchange.org?subject=App%20idea"
+            "href": "mailto:sam@appsforchange.org?subject=App%20idea"
           }
         ]
       },
@@ -1170,7 +1170,7 @@
           {
             "type": "link",
             "text": "Add me to the tester list",
-            "href": "mailto:info@appsforchange.org?subject=Beta%20tester"
+            "href": "mailto:sam@appsforchange.org?subject=Beta%20tester"
           }
         ]
       },
@@ -1184,7 +1184,7 @@
           {
             "type": "link",
             "text": "I'm interested",
-            "href": "mailto:info@appsforchange.org?subject=Focus%20group"
+            "href": "mailto:sam@appsforchange.org?subject=Focus%20group"
           }
         ]
       },
@@ -1223,7 +1223,7 @@
           {
             "type": "link",
             "text": "Start a conversation",
-            "href": "mailto:info@appsforchange.org?subject=Partnership"
+            "href": "mailto:sam@appsforchange.org?subject=Partnership"
           }
         ]
       },
