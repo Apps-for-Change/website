@@ -51,7 +51,7 @@
       },
       {
         "text": "Become a private tester",
-        "href": "mailto:info@appsforchange.org?subject=Private%20Tester%3A%20Goal%20Getter",
+        "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Goal%20Getter",
         "secondary": true
       }
     ],
@@ -196,7 +196,7 @@
           {
             "type": "link",
             "text": "Save me a spot",
-            "href": "mailto:info@appsforchange.org?subject=Town%20Hall%3A%20Goal%20Getter"
+            "href": "mailto:sam@appsforchange.org?subject=Town%20Hall%3A%20Goal%20Getter"
           },
           {
             "type": "h3",
@@ -209,7 +209,7 @@
           {
             "type": "link",
             "text": "Invite me to test",
-            "href": "mailto:info@appsforchange.org?subject=Private%20Tester%3A%20Goal%20Getter"
+            "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Goal%20Getter"
           },
           {
             "type": "h3",
