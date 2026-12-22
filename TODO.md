@@ -8,7 +8,7 @@
 - [x] Site URL in `astro.config.mjs` is `https://appsforchange.org`
 - [x] Navbar brand link returns to home
 - [x] Privacy policy rewritten per app (on-device vs cloud vs optional AI)
-- [x] Beat the Craving counter copy: increments on coping choice, not app open
+- [x] Abstain by AFC counter copy: increments on coping choice, not app open
 
 ## Remaining
 

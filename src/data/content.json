@@ -2,7 +2,7 @@
   {
     "slug": "apps",
     "title": "Our Free Apps | Apps for Change",
-    "description": "Goal Getter, Care About You, Beat the Craving, and Advocate's Compass: four free, private apps from a Minnesota nonprofit, coming in 2027.",
+    "description": "Goals by AFC, Kind by AFC, Abstain by AFC, and Advocate by AFC: four free, private apps from a Minnesota nonprofit, coming in 2027.",
     "headline": "Our apps",
     "body": "Four free apps for four parts of a good life: growing toward your goals, caring for others, staying strong when cravings hit, and speaking up for yourself. All four are coming to iPhone and Android in 2027.",
     "label": "",
@@ -37,12 +37,12 @@
     ]
   },
   {
-    "slug": "apps/goal-getter",
-    "title": "Goal Getter | Apps for Change",
-    "description": "Goal Getter helps you set goals for every part of your life, break them into small steps, and see where you're thriving and where you need a little more care.",
+    "slug": "apps/goals-by-afc",
+    "title": "Goals by AFC | Apps for Change",
+    "description": "Goals by AFC helps you set goals for every part of your life, break them into small steps, and see where you're thriving and where you need a little more care.",
     "headline": "Your whole life, one clear view.",
-    "body": "You're juggling work, family, money, health, and maybe a dream you keep putting off. Goal Getter helps you set goals for every part of your life, break them into small steps, and see where you're thriving and where you need a little more care.",
-    "label": "Goal Getter · Coming 2027",
+    "body": "You're juggling work, family, money, health, and maybe a dream you keep putting off. Goals by AFC helps you set goals for every part of your life, break them into small steps, and see where you're thriving and where you need a little more care.",
+    "label": "Goals by AFC · Coming 2027",
     "tagline": "Free. No ads. Never sold. Built by a nonprofit, for you.",
     "actions": [
       {
@@ -69,7 +69,7 @@
           },
           {
             "type": "p",
-            "text": "You don't need to do more. You need to see your life clearly and take the next right step. That's what Goal Getter is for."
+            "text": "You don't need to do more. You need to see your life clearly and take the next right step. That's what Goals by AFC is for."
           }
         ]
       },
@@ -78,7 +78,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Most goal apps focus on one habit at a time. Goal Getter grew out of our founding framework of eight areas of a balanced life. As we built it, we saw that a full life needed even more room, so the eight grew into twelve:"
+            "text": "Most goal apps focus on one habit at a time. Goals by AFC grew out of our founding framework of eight areas of a balanced life. As we built it, we saw that a full life needed even more room, so the eight grew into twelve:"
           },
           {
             "type": "p",
@@ -98,7 +98,7 @@
             "items": [
               "Explore your life areas. Start by reading about the twelve areas and thinking about which ones you want to grow.",
               "Set your first goal. Name what you want, choose its life area, and break it into action steps and milestones you can actually do.",
-              "Put it on your calendar. Give each step a date so it fits into real life. Your steps, milestones, and due dates show up on the Goal Getter calendar, and you can add them to your phone's calendar too.",
+              "Put it on your calendar. Give each step a date so it fits into real life. Your steps, milestones, and due dates show up on the Goals by AFC calendar, and you can add them to your phone's calendar too.",
               "See the whole picture. Open your dashboard to see every goal, every area, and what needs your attention next."
             ]
           }
@@ -141,17 +141,17 @@
             "items": [
               "Reminders that fit your schedule. Check-ins come when they're helpful, not overwhelming.",
               "Reflections. Write a few short notes on what's working and what you'd change. Small insights add up.",
-              "Celebrate your milestones. Every win shows up in Today's Updates, and if you'd like, Goal Getter will email you a note to celebrate it."
+              "Celebrate your milestones. Every win shows up in Today's Updates, and if you'd like, Goals by AFC will email you a note to celebrate it."
             ]
           }
         ]
       },
       {
-        "heading": "Why we built Goal Getter",
+        "heading": "Why we built Goals by AFC",
         "blocks": [
           {
             "type": "quote",
-            "text": "“Taking a holistic approach to my own goals changed my life. Looking at every area, not just work or money, led me to more meaningful relationships, a healthier outlook, and the courage to start this nonprofit. I built Goal Getter so anyone can have that same clear view of their life, for free.”",
+            "text": "“Taking a holistic approach to my own goals changed my life. Looking at every area, not just work or money, led me to more meaningful relationships, a healthier outlook, and the courage to start this nonprofit. I built Goals by AFC so anyone can have that same clear view of their life, for free.”",
             "cite": "— Sam, Founder, Apps for Change"
           }
         ]
@@ -161,7 +161,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Goal Getter is made by Apps for Change, a Minnesota 501(c)(3) nonprofit. We don't sell subscriptions, run ads, or sell your data, and we never will."
+            "text": "Goals by AFC is made by Apps for Change, a Minnesota 501(c)(3) nonprofit. We don't sell subscriptions, run ads, or sell your data, and we never will."
           },
           {
             "type": "list",
@@ -183,7 +183,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Goal Getter launches in 2027 on iPhone and Android. Here's how to get involved before then:"
+            "text": "Goals by AFC launches in 2027 on iPhone and Android. Here's how to get involved before then:"
           },
           {
             "type": "h3",
@@ -191,7 +191,7 @@
           },
           {
             "type": "p",
-            "text": "We'll unveil Goal Getter at one of our 2027 virtual community town halls. Come see it, ask questions, and share ideas that shape what we build."
+            "text": "We'll unveil Goals by AFC at one of our 2027 virtual community town halls. Come see it, ask questions, and share ideas that shape what we build."
           },
           {
             "type": "link",
@@ -204,7 +204,7 @@
           },
           {
             "type": "p",
-            "text": "Try Goal Getter before launch and help us make it better."
+            "text": "Try Goals by AFC before launch and help us make it better."
           },
           {
             "type": "link",
@@ -231,13 +231,13 @@
         "blocks": [
           {
             "type": "faq",
-            "question": "How much does Goal Getter cost?",
+            "question": "How much does Goals by AFC cost?",
             "text": "Nothing, now or later. It's free because we're a nonprofit funded by donations, not by our users."
           },
           {
             "type": "faq",
             "question": "When can I download it?",
-            "text": "Goal Getter launches in 2027. Sign up above to be the first to know, or join us as a private tester."
+            "text": "Goals by AFC launches in 2027. Sign up above to be the first to know, or join us as a private tester."
           },
           {
             "type": "faq",
@@ -249,12 +249,12 @@
     ]
   },
   {
-    "slug": "apps/care-about-you",
-    "title": "Care About You | Apps for Change",
-    "description": "Be the friend you mean to be. Care About You helps you turn good intentions into small, real acts of kindness for the people in your life and for yourself.",
+    "slug": "apps/kind-by-afc",
+    "title": "Kind by AFC | Apps for Change",
+    "description": "Be the friend you mean to be. Kind by AFC helps you turn good intentions into small, real acts of kindness for the people in your life and for yourself.",
     "headline": "Be the friend you mean to be.",
-    "body": "You think about the people you love all the time. You mean to call, send that note, or finally get coffee. Then the week fills up, and another month goes by. Care About You helps you turn those good intentions into small, real acts of kindness for the people in your life and for yourself.",
-    "label": "Care About You · Coming 2027",
+    "body": "You think about the people you love all the time. You mean to call, send that note, or finally get coffee. Then the week fills up, and another month goes by. Kind by AFC helps you turn those good intentions into small, real acts of kindness for the people in your life and for yourself.",
+    "label": "Kind by AFC · Coming 2027",
     "tagline": "Free. No ads. Never sold. Built by a nonprofit, for you.",
     "actions": [
       {
@@ -282,7 +282,7 @@
           },
           {
             "type": "p",
-            "text": "You're not a bad friend. You're busy. Care About You makes it easier to show up."
+            "text": "You're not a bad friend. You're busy. Kind by AFC makes it easier to show up."
           }
         ]
       },
@@ -325,16 +325,16 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Care About You isn't a social network. There are no followers, no public feeds, and no one keeping score. Your kindness stays between you and the people you care about. Your monthly recap is just for you, a quiet reminder of the good you're putting into the world."
+            "text": "Kind by AFC isn't a social network. There are no followers, no public feeds, and no one keeping score. Your kindness stays between you and the people you care about. Your monthly recap is just for you, a quiet reminder of the good you're putting into the world."
           }
         ]
       },
       {
-        "heading": "Why we built Care About You",
+        "heading": "Why we built Kind by AFC",
         "blocks": [
           {
             "type": "quote",
-            "text": "“So many relationships today feel transactional. I built Care About You because I believe people would benefit from simple reminders to do kind things for others and for themselves. Small acts, done often, can change how we feel about each other and about ourselves.”",
+            "text": "“So many relationships today feel transactional. I built Kind by AFC because I believe people would benefit from simple reminders to do kind things for others and for themselves. Small acts, done often, can change how we feel about each other and about ourselves.”",
             "cite": "— Sam, Founder and Executive Director, Apps for Change"
           }
         ]
@@ -344,7 +344,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Your people, plans, and notes are private. They're stored securely in your account, never sold, and never used for ads. Care About You doesn't use AI. The app asks your permission before adding anything to your calendar, and it never reads your other events."
+            "text": "Your people, plans, and notes are private. They're stored securely in your account, never sold, and never used for ads. Kind by AFC doesn't use AI. The app asks your permission before adding anything to your calendar, and it never reads your other events."
           },
           {
             "type": "p",
@@ -362,7 +362,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Care About You launches in 2027. Here's how to get involved before then:"
+            "text": "Kind by AFC launches in 2027. Here's how to get involved before then:"
           },
           {
             "type": "h3",
@@ -409,7 +409,7 @@
           },
           {
             "type": "p",
-            "text": "We'll show Care About You at a virtual community town hall in 2027, where you can share feedback and your own app ideas."
+            "text": "We'll show Kind by AFC at a virtual community town hall in 2027, where you can share feedback and your own app ideas."
           },
           {
             "type": "link",
@@ -423,30 +423,30 @@
         "blocks": [
           {
             "type": "faq",
-            "question": "How much does Care About You cost?",
+            "question": "How much does Kind by AFC cost?",
             "text": "Nothing, now or later. It's free because we're a nonprofit funded by donations, not by our users."
           },
           {
             "type": "faq",
             "question": "When can I download it?",
-            "text": "Care About You launches in 2027. Sign up above to be the first to know, or join us as a private tester."
+            "text": "Kind by AFC launches in 2027. Sign up above to be the first to know, or join us as a private tester."
           },
           {
             "type": "faq",
             "question": "Will the people I add know they're in the app?",
-            "text": "No. Care About You isn't a social network, and it never contacts the people on your list. Only you can see your people, plans, and notes."
+            "text": "No. Kind by AFC isn't a social network, and it never contacts the people on your list. Only you can see your people, plans, and notes."
           }
         ]
       }
     ]
   },
   {
-    "slug": "apps/beat-the-craving",
-    "title": "Beat the Craving | Apps for Change",
-    "description": "Cravings pass. Beat the Craving puts your coping strategies one tap away, counts every craving you beat, and helps you learn your triggers. Free, private, and judgment-free.",
+    "slug": "apps/abstain-by-afc",
+    "title": "Abstain by AFC | Apps for Change",
+    "description": "Cravings pass. Abstain by AFC puts your coping strategies one tap away, counts every craving you beat, and helps you learn your triggers. Free, private, and judgment-free.",
     "headline": "Cravings pass. You'll have a plan for every one.",
-    "body": "The first weeks of recovery are the hardest, and cravings don't wait for a good time. Beat the Craving puts the coping strategies you trust one tap away, counts every craving you beat, and helps you see what sets them off. Your plan, ready when you need it.",
-    "label": "Beat the Craving · Coming 2027",
+    "body": "The first weeks of recovery are the hardest, and cravings don't wait for a good time. Abstain by AFC puts the coping strategies you trust one tap away, counts every craving you beat, and helps you see what sets them off. Your plan, ready when you need it.",
+    "label": "Abstain by AFC · Coming 2027",
     "tagline": "Free. No ads. Never sold. Built by a nonprofit, for you.",
     "actions": [
       {
@@ -484,7 +484,7 @@
           },
           {
             "type": "p",
-            "text": "Willpower alone is a lot to ask. You need a plan you can reach in seconds. That's what Beat the Craving is for."
+            "text": "Willpower alone is a lot to ask. You need a plan you can reach in seconds. That's what Abstain by AFC is for."
           }
         ]
       },
@@ -507,7 +507,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Beat the Craving comes with coping strategies people in recovery rely on:"
+            "text": "Abstain by AFC comes with coping strategies people in recovery rely on:"
           },
           {
             "type": "p",
@@ -544,7 +544,7 @@
           },
           {
             "type": "p",
-            "text": "Log what was happening: the time, the place, how you felt, and who you were with, or write it in your own words. Over time, Beat the Craving shows your patterns, like cravings that hit most in the evening, so you can plan ahead for them."
+            "text": "Log what was happening: the time, the place, how you felt, and who you were with, or write it in your own words. Over time, Abstain by AFC shows your patterns, like cravings that hit most in the evening, so you can plan ahead for them."
           }
         ]
       },
@@ -554,9 +554,9 @@
           {
             "type": "list",
             "items": [
-              "No notifications, ever. Beat the Craving never sends alerts, so nothing about your recovery pops up on your lock screen.",
+              "No notifications, ever. Abstain by AFC never sends alerts, so nothing about your recovery pops up on your lock screen.",
               "No AI, by design. Everything in the app comes from you: your strategies, your words, your plan.",
-              "Any path to recovery. 12-step, faith-based, counseling, medication-assisted treatment, or cutting back. Beat the Craving works alongside whatever is working for you.",
+              "Any path to recovery. 12-step, faith-based, counseling, medication-assisted treatment, or cutting back. Abstain by AFC works alongside whatever is working for you.",
               "Alcohol, nicotine, or other drugs. If cravings are part of your story, this app is for you."
             ]
           }
@@ -567,7 +567,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Beat the Craving is made by Apps for Change, a Minnesota 501(c)(3) nonprofit. Help should never sit behind a paywall, and your recovery should never be someone else's business."
+            "text": "Abstain by AFC is made by Apps for Change, a Minnesota 501(c)(3) nonprofit. Help should never sit behind a paywall, and your recovery should never be someone else's business."
           },
           {
             "type": "list",
@@ -590,7 +590,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Beat the Craving is a self-help tool. It isn't addiction treatment, and it doesn't replace care from a doctor, counselor, or recovery program."
+            "text": "Abstain by AFC is a self-help tool. It isn't addiction treatment, and it doesn't replace care from a doctor, counselor, or recovery program."
           },
           {
             "type": "crisis"
@@ -602,7 +602,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Beat the Craving launches in 2027 on iPhone and Android. Here's how to get involved before then:"
+            "text": "Abstain by AFC launches in 2027 on iPhone and Android. Here's how to get involved before then:"
           },
           {
             "type": "h3",
@@ -610,7 +610,7 @@
           },
           {
             "type": "p",
-            "text": "We'll unveil Beat the Craving at one of our 2027 virtual community town halls. Come see it, ask questions, and share ideas that shape what we build."
+            "text": "We'll unveil Abstain by AFC at one of our 2027 virtual community town halls. Come see it, ask questions, and share ideas that shape what we build."
           },
           {
             "type": "link",
@@ -623,7 +623,7 @@
           },
           {
             "type": "p",
-            "text": "Try Beat the Craving before launch and help us make it better."
+            "text": "Try Abstain by AFC before launch and help us make it better."
           },
           {
             "type": "link",
@@ -663,18 +663,18 @@
         "blocks": [
           {
             "type": "faq",
-            "question": "How much does Beat the Craving cost?",
+            "question": "How much does Abstain by AFC cost?",
             "text": "Nothing, now or later. It's free because we're a nonprofit funded by donations, not by our users."
           },
           {
             "type": "faq",
             "question": "Does it work with my recovery program?",
-            "text": "Yes. Beat the Craving doesn't follow one method. Use it alongside a 12-step group, your faith, counseling, medication-assisted treatment, or your own plan to cut back."
+            "text": "Yes. Abstain by AFC doesn't follow one method. Use it alongside a 12-step group, your faith, counseling, medication-assisted treatment, or your own plan to cut back."
           },
           {
             "type": "faq",
             "question": "Will anyone know I'm using it?",
-            "text": "The app never sends notifications, and we never share your entries with anyone. Beat the Craving doesn't have its own passcode, so keep your phone's lock screen turned on."
+            "text": "The app never sends notifications, and we never share your entries with anyone. Abstain by AFC doesn't have its own passcode, so keep your phone's lock screen turned on."
           },
           {
             "type": "faq",
@@ -686,12 +686,12 @@
     ]
   },
   {
-    "slug": "apps/advocates-compass",
-    "title": "Advocate's Compass | Apps for Change",
-    "description": "Speaking up for yourself isn't always easy, especially with a doctor, a landlord, a boss, or a room full of professionals making decisions about your life. Advocate's Compass helps you learn the skills, find the words, and walk in prepared.",
+    "slug": "apps/advocate-by-afc",
+    "title": "Advocate by AFC | Apps for Change",
+    "description": "Speaking up for yourself isn't always easy, especially with a doctor, a landlord, a boss, or a room full of professionals making decisions about your life. Advocate by AFC helps you learn the skills, find the words, and walk in prepared.",
     "headline": "Know what to say when it matters most.",
-    "body": "Speaking up for yourself isn't always easy, especially with a doctor, a landlord, a boss, or a room full of professionals making decisions about your life. Advocate's Compass helps you learn the skills, find the words, and walk in prepared.",
-    "label": "Advocate's Compass · Coming 2027",
+    "body": "Speaking up for yourself isn't always easy, especially with a doctor, a landlord, a boss, or a room full of professionals making decisions about your life. Advocate by AFC helps you learn the skills, find the words, and walk in prepared.",
+    "label": "Advocate by AFC · Coming 2027",
     "tagline": "Free. No ads. Never sold. Built by a nonprofit, for you.",
     "actions": [
       {
@@ -719,7 +719,7 @@
           },
           {
             "type": "p",
-            "text": "You don't need to become an expert. You need the right words and a plan before you walk in. That's what Advocate's Compass is for."
+            "text": "You don't need to become an expert. You need the right words and a plan before you walk in. That's what Advocate by AFC is for."
           }
         ]
       },
@@ -764,11 +764,11 @@
         ]
       },
       {
-        "heading": "Why we built Advocate's Compass",
+        "heading": "Why we built Advocate by AFC",
         "blocks": [
           {
             "type": "p",
-            "text": "Advocate's Compass grew out of years of experience in Minnesota human services. We saw how often people needed better tools to plan their own lives and speak up for themselves."
+            "text": "Advocate by AFC grew out of years of experience in Minnesota human services. We saw how often people needed better tools to plan their own lives and speak up for themselves."
           }
         ]
       },
@@ -777,7 +777,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Advocate's Compass is made by Apps for Change, a Minnesota 501(c)(3) nonprofit. We don't sell subscriptions, run ads, or sell your data, and we never will."
+            "text": "Advocate by AFC is made by Apps for Change, a Minnesota 501(c)(3) nonprofit. We don't sell subscriptions, run ads, or sell your data, and we never will."
           },
           {
             "type": "list",
@@ -800,7 +800,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Advocate's Compass offers general education and practice tools, not legal advice. For legal questions, talk with a lawyer or a legal aid organization."
+            "text": "Advocate by AFC offers general education and practice tools, not legal advice. For legal questions, talk with a lawyer or a legal aid organization."
           }
         ]
       },
@@ -809,7 +809,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Advocate's Compass launches in 2027 on iPhone and Android. Here's how to get involved before then:"
+            "text": "Advocate by AFC launches in 2027 on iPhone and Android. Here's how to get involved before then:"
           },
           {
             "type": "h3",
@@ -817,7 +817,7 @@
           },
           {
             "type": "p",
-            "text": "We'll unveil Advocate's Compass at one of our 2027 virtual community town halls. Come see it, ask questions, and share ideas that shape what we build."
+            "text": "We'll unveil Advocate by AFC at one of our 2027 virtual community town halls. Come see it, ask questions, and share ideas that shape what we build."
           },
           {
             "type": "link",
@@ -830,7 +830,7 @@
           },
           {
             "type": "p",
-            "text": "Try Advocate's Compass before launch and help us make it better."
+            "text": "Try Advocate by AFC before launch and help us make it better."
           },
           {
             "type": "link",
@@ -870,23 +870,23 @@
         "blocks": [
           {
             "type": "faq",
-            "question": "How much does Advocate's Compass cost?",
+            "question": "How much does Advocate by AFC cost?",
             "text": "Nothing, now or later. It's free because we're a nonprofit funded by donations, not by our users."
           },
           {
             "type": "faq",
             "question": "When can I download it?",
-            "text": "Advocate's Compass launches in 2027. Sign up above to be the first to know, or join us as a private tester."
+            "text": "Advocate by AFC launches in 2027. Sign up above to be the first to know, or join us as a private tester."
           },
           {
             "type": "faq",
             "question": "Is this legal advice?",
-            "text": "No. Advocate's Compass offers general education and practice tools. For legal questions, talk with a lawyer or a legal aid organization."
+            "text": "No. Advocate by AFC offers general education and practice tools. For legal questions, talk with a lawyer or a legal aid organization."
           },
           {
             "type": "faq",
             "question": "Does it use AI?",
-            "text": "No. Advocate's Compass doesn't use AI."
+            "text": "No. Advocate by AFC doesn't use AI."
           }
         ]
       }
@@ -928,25 +928,25 @@
             ],
             "rows": [
               [
-                "Goal Getter",
+                "Goals by AFC",
                 "Yes",
                 "Your account, on our secure cloud servers",
                 "No"
               ],
               [
-                "Care About You",
+                "Kind by AFC",
                 "Yes",
                 "Your account, on our secure cloud servers",
                 "No"
               ],
               [
-                "Beat the Craving",
+                "Abstain by AFC",
                 "Yes",
                 "Your account, on our secure cloud servers",
                 "No"
               ],
               [
-                "Advocate's Compass",
+                "Advocate by AFC",
                 "Yes",
                 "Your account, on our secure cloud servers",
                 "No"
@@ -964,7 +964,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Only what each app needs to work: your email and a name or username for your account, the entries you create, and basic technical details like device type and crash reports. We don't collect your precise location, and we don't build advertising profiles. Goal Getter and Care About You ask your permission before adding anything to your calendar."
+            "text": "Only what each app needs to work: your email and a name or username for your account, the entries you create, and basic technical details like device type and crash reports. We don't collect your precise location, and we don't build advertising profiles. Goals by AFC and Kind by AFC ask your permission before adding anything to your calendar."
           }
         ]
       },
@@ -991,7 +991,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Entries in Beat the Craving may relate to recovery, substance use, or emotional well-being. We treat them as sensitive and protect them that way."
+            "text": "Entries in Abstain by AFC may relate to recovery, substance use, or emotional well-being. We treat them as sensitive and protect them that way."
           }
         ]
       },
@@ -1587,8 +1587,8 @@
               "Town hall dates set. Our 2027 quarterly virtual town halls are Wednesdays, February 17, May 19, August 18, and November 17, from 7 to 8 p.m. Central Time on Google Meet. Each one previews an app and gathers your ideas. To get the Meet link, email sam@appsforchange.org. (Dec 2026)",
               "Google Ad Grants. AFC was approved for Google Ad Grants. (Nov 2026)",
               "Measurement plan published. Our Measurement and Evaluation Plan and Impact Measures explain how we’ll track each app’s reach, use, and outcomes. (Oct 2026)",
-              "Four apps in development. Advocate’s Compass, Goal Getter, Care About You, and Beat the Craving are all in development and testing. (Oct 2026)",
-              "2027 launch schedule. Advocate’s Compass launches first, in April, followed by Goal Getter in mid-September, Care About You by November 13, and Beat the Craving in early December. (Oct 2026)",
+              "Four apps in development. Advocate by AFC, Goals by AFC, Kind by AFC, and Abstain by AFC are all in development and testing. (Oct 2026)",
+              "2027 launch schedule. Advocate by AFC launches first, in April, followed by Goals by AFC in mid-September, Kind by AFC by November 13, and Abstain by AFC in early December. (Oct 2026)",
               "Google for Nonprofits. AFC was approved for Google for Nonprofits. (Sep 2026)",
               "EIN received. (Feb 2026)",
               "IRS determination letter received. (Feb 2026)"
@@ -1760,7 +1760,7 @@
           },
           {
             "type": "faq",
-            "question": "Is Beat the Craving a treatment program?",
+            "question": "Is Abstain by AFC a treatment program?",
             "text": "No. It's a self-help tool. It isn't addiction treatment and doesn't replace a doctor, counselor, or recovery program."
           },
           {

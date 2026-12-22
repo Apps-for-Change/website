@@ -1,26 +1,26 @@
 [
   {
-    "name": "Goal Getter",
+    "name": "Goals by AFC",
     "description": "Set goals for every part of your life, break them into small steps, and see your whole life in one clear view.",
-    "icon": "/images/goal-getter.png",
-    "href": "/apps/goal-getter"
+    "icon": "/images/goals-by-afc.png",
+    "href": "/apps/goals-by-afc"
   },
   {
-    "name": "Care About You",
+    "name": "Kind by AFC",
     "description": "Get thoughtful kindness ideas for the people in your life, then put them on your calendar.",
-    "icon": "/images/care-about-you.png",
-    "href": "/apps/care-about-you"
+    "icon": "/images/kind-by-afc.png",
+    "href": "/apps/kind-by-afc"
   },
   {
-    "name": "Beat the Craving",
+    "name": "Abstain by AFC",
     "description": "Build your own toolkit of coping strategies and count every craving you beat.",
-    "icon": "/images/beat-the-craving.jpg",
-    "href": "/apps/beat-the-craving"
+    "icon": "/images/abstain-by-afc.jpg",
+    "href": "/apps/abstain-by-afc"
   },
   {
-    "name": "Advocate's Compass",
+    "name": "Advocate by AFC",
     "description": "Learn to speak up for yourself, find the right words, and walk into meetings prepared.",
-    "icon": "/images/advocates-compass.png",
-    "href": "/apps/advocates-compass"
+    "icon": "/images/advocate-by-afc.png",
+    "href": "/apps/advocate-by-afc"
   }
 ]
