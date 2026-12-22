@@ -1348,7 +1348,7 @@
           },
           {
             "type": "p",
-            "text": "Our bylaws, policies, and financial information are available on request at info@appsforchange.org."
+            "text": "Our bylaws, policies, and financial information are available on request at sam@appsforchange.org."
           }
         ]
       }
@@ -1574,12 +1574,12 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Our bylaws and IRS filings, including our IRS determination letter, are available on request. Email info@appsforchange.org."
+            "text": "Our bylaws and IRS filings, including our IRS determination letter, are available on request. Email sam@appsforchange.org."
           },
           {
             "type": "link",
             "text": "Request a document",
-            "href": "mailto:info@appsforchange.org?subject=Document%20request"
+            "href": "mailto:sam@appsforchange.org?subject=Document%20request"
           }
         ]
       },
