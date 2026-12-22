@@ -1765,14 +1765,14 @@
           },
           {
             "type": "faq-link",
-            "text": "Email info@appsforchange.org, or bring it to a town hall",
+            "text": "Email sam@appsforchange.org, or bring it to a town hall",
             "href": "/town-halls",
             "question": "I have an app idea. Where do I send it?"
           },
           {
             "type": "faq",
             "question": "Can my organization use your apps?",
-            "text": "We'd love to talk. Email info@appsforchange.org."
+            "text": "We'd love to talk. Email sam@appsforchange.org."
           },
           {
             "type": "crisis"
