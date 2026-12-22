@@ -266,12 +266,12 @@
           {
             "type": "link",
             "text": "Get launch updates",
-            "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Care%20About%20You"
+            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Care%20About%20You"
           },
           {
             "type": "link",
             "text": "Become a private tester",
-            "href": "mailto:info@appsforchange.org?subject=Private%20Tester%3A%20Care%20About%20You"
+            "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Care%20About%20You"
           }
         ]
       },
@@ -380,17 +380,17 @@
               {
                 "text": "Get launch updates. We'll let you know the moment it's available.",
                 "linkText": "Tell me when it launches",
-                "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Care%20About%20You"
+                "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Care%20About%20You"
               },
               {
                 "text": "Become a private tester. Try it early and help us make it better.",
                 "linkText": "Invite me to test",
-                "href": "mailto:info@appsforchange.org?subject=Private%20Tester%3A%20Care%20About%20You"
+                "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Care%20About%20You"
               },
               {
                 "text": "Join a focus group. Share what you'd want from a kindness app.",
                 "linkText": "I'm interested",
-                "href": "mailto:info@appsforchange.org?subject=Focus%20Group%3A%20Care%20About%20You"
+                "href": "mailto:sam@appsforchange.org?subject=Focus%20Group%3A%20Care%20About%20You"
               },
               {
                 "text": "See it at a town hall. We'll show Care About You at a virtual community town hall in 2027, where you can share feedback and your own app ideas.",
