@@ -1209,7 +1209,7 @@
           {
             "type": "link",
             "text": "Volunteer with us",
-            "href": "mailto:info@appsforchange.org?subject=Volunteer"
+            "href": "mailto:sam@appsforchange.org?subject=Volunteer"
           }
         ]
       },
@@ -1250,7 +1250,7 @@
           },
           {
             "type": "p",
-            "text": "Questions? Email info@appsforchange.org. We reply within two business days."
+            "text": "Questions? Email sam@appsforchange.org. We reply within two business days."
           }
         ]
       }
