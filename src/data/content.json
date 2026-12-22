@@ -255,26 +255,19 @@
     "headline": "Be the friend you mean to be.",
     "body": "You think about the people you love all the time. You mean to call, send that note, or finally get coffee. Then the week fills up, and another month goes by. Care About You helps you turn those good intentions into small, real acts of kindness for the people in your life and for yourself.",
     "label": "Care About You · Coming 2027",
-    "sections": [
+    "tagline": "Free. No ads. Never sold. Built by a nonprofit, for you.",
+    "actions": [
       {
-        "heading": "",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Free. No ads. Never sold. Built by a nonprofit, for you."
-          },
-          {
-            "type": "link",
-            "text": "Get launch updates",
-            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Care%20About%20You"
-          },
-          {
-            "type": "link",
-            "text": "Become a private tester",
-            "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Care%20About%20You"
-          }
-        ]
+        "text": "Get launch updates",
+        "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Care%20About%20You"
       },
+      {
+        "text": "Become a private tester",
+        "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Care%20About%20You",
+        "secondary": true
+      }
+    ],
+    "sections": [
       {
         "heading": "Sound familiar?",
         "blocks": [
@@ -337,15 +330,12 @@
         ]
       },
       {
-        "heading": "Why we built it",
+        "heading": "Why we built Care About You",
         "blocks": [
           {
-            "type": "p",
-            "text": "“So many relationships today feel transactional. I built Care About You because I believe people would benefit from simple reminders to do kind things for others and for themselves. Small acts, done often, can change how we feel about each other and about ourselves.”"
-          },
-          {
-            "type": "p",
-            "text": "— Sam, Founder and Executive Director, Apps for Change"
+            "type": "quote",
+            "text": "“So many relationships today feel transactional. I built Care About You because I believe people would benefit from simple reminders to do kind things for others and for themselves. Small acts, done often, can change how we feel about each other and about ourselves.”",
+            "cite": "— Sam, Founder and Executive Director, Apps for Change"
           }
         ]
       },
@@ -375,29 +365,76 @@
             "text": "Care About You launches in 2027. Here's how to get involved before then:"
           },
           {
-            "type": "list",
-            "items": [
-              {
-                "text": "Get launch updates. We'll let you know the moment it's available.",
-                "linkText": "Tell me when it launches",
-                "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Care%20About%20You"
-              },
-              {
-                "text": "Become a private tester. Try it early and help us make it better.",
-                "linkText": "Invite me to test",
-                "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Care%20About%20You"
-              },
-              {
-                "text": "Join a focus group. Share what you'd want from a kindness app.",
-                "linkText": "I'm interested",
-                "href": "mailto:sam@appsforchange.org?subject=Focus%20Group%3A%20Care%20About%20You"
-              },
-              {
-                "text": "See it at a town hall. We'll show Care About You at a virtual community town hall in 2027, where you can share feedback and your own app ideas.",
-                "linkText": "Sign me up",
-                "href": "mailto:sam@appsforchange.org?subject=Town%20Hall%3A%20Care%20About%20You"
-              }
-            ]
+            "type": "h3",
+            "text": "Get launch updates"
+          },
+          {
+            "type": "p",
+            "text": "We'll let you know the moment it's available."
+          },
+          {
+            "type": "link",
+            "text": "Tell me when it launches",
+            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Care%20About%20You"
+          },
+          {
+            "type": "h3",
+            "text": "Become a private tester"
+          },
+          {
+            "type": "p",
+            "text": "Try it early and help us make it better."
+          },
+          {
+            "type": "link",
+            "text": "Invite me to test",
+            "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Care%20About%20You"
+          },
+          {
+            "type": "h3",
+            "text": "Join a focus group"
+          },
+          {
+            "type": "p",
+            "text": "Share what you'd want from a kindness app."
+          },
+          {
+            "type": "link",
+            "text": "I'm interested",
+            "href": "mailto:sam@appsforchange.org?subject=Focus%20Group%3A%20Care%20About%20You"
+          },
+          {
+            "type": "h3",
+            "text": "See it at a town hall"
+          },
+          {
+            "type": "p",
+            "text": "We'll show Care About You at a virtual community town hall in 2027, where you can share feedback and your own app ideas."
+          },
+          {
+            "type": "link",
+            "text": "Sign me up",
+            "href": "mailto:sam@appsforchange.org?subject=Town%20Hall%3A%20Care%20About%20You"
+          }
+        ]
+      },
+      {
+        "heading": "Questions",
+        "blocks": [
+          {
+            "type": "faq",
+            "question": "How much does Care About You cost?",
+            "text": "Nothing, now or later. It's free because we're a nonprofit funded by donations, not by our users."
+          },
+          {
+            "type": "faq",
+            "question": "When can I download it?",
+            "text": "Care About You launches in 2027. Sign up above to be the first to know, or join us as a private tester."
+          },
+          {
+            "type": "faq",
+            "question": "Will the people I add know they're in the app?",
+            "text": "No. Care About You isn't a social network, and it never contacts the people on your list. Only you can see your people, plans, and notes."
           }
         ]
       }
