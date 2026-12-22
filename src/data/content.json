@@ -30,7 +30,7 @@
           {
             "type": "link",
             "text": "Get launch updates",
-            "href": "mailto:info@appsforchange.org?subject=Launch%20updates"
+            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates"
           }
         ]
       }
@@ -47,11 +47,11 @@
     "actions": [
       {
         "text": "Get launch updates",
-        "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Goal%20Getter"
+        "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Goal%20Getter"
       },
       {
         "text": "Become a private tester",
-        "href": "mailto:info@appsforchange.org?subject=Private%20Tester%3A%20Goal%20Getter",
+        "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Goal%20Getter",
         "secondary": true
       }
     ],
@@ -196,7 +196,7 @@
           {
             "type": "link",
             "text": "Save me a spot",
-            "href": "mailto:info@appsforchange.org?subject=Town%20Hall%3A%20Goal%20Getter"
+            "href": "mailto:sam@appsforchange.org?subject=Town%20Hall%3A%20Goal%20Getter"
           },
           {
             "type": "h3",
@@ -209,7 +209,7 @@
           {
             "type": "link",
             "text": "Invite me to test",
-            "href": "mailto:info@appsforchange.org?subject=Private%20Tester%3A%20Goal%20Getter"
+            "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Goal%20Getter"
           },
           {
             "type": "h3",
@@ -222,7 +222,7 @@
           {
             "type": "link",
             "text": "Tell me when it launches",
-            "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Goal%20Getter"
+            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Goal%20Getter"
           }
         ]
       },
@@ -255,26 +255,19 @@
     "headline": "Be the friend you mean to be.",
     "body": "You think about the people you love all the time. You mean to call, send that note, or finally get coffee. Then the week fills up, and another month goes by. Care About You helps you turn those good intentions into small, real acts of kindness for the people in your life and for yourself.",
     "label": "Care About You · Coming 2027",
-    "sections": [
+    "tagline": "Free. No ads. Never sold. Built by a nonprofit, for you.",
+    "actions": [
       {
-        "heading": "",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Free. No ads. Never sold. Built by a nonprofit, for you."
-          },
-          {
-            "type": "link",
-            "text": "Get launch updates",
-            "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Care%20About%20You"
-          },
-          {
-            "type": "link",
-            "text": "Become a private tester",
-            "href": "mailto:info@appsforchange.org?subject=Private%20Tester%3A%20Care%20About%20You"
-          }
-        ]
+        "text": "Get launch updates",
+        "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Care%20About%20You"
       },
+      {
+        "text": "Become a private tester",
+        "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Care%20About%20You",
+        "secondary": true
+      }
+    ],
+    "sections": [
       {
         "heading": "Sound familiar?",
         "blocks": [
@@ -337,15 +330,12 @@
         ]
       },
       {
-        "heading": "Why we built it",
+        "heading": "Why we built Care About You",
         "blocks": [
           {
-            "type": "p",
-            "text": "“So many relationships today feel transactional. I built Care About You because I believe people would benefit from simple reminders to do kind things for others and for themselves. Small acts, done often, can change how we feel about each other and about ourselves.”"
-          },
-          {
-            "type": "p",
-            "text": "— Sam, Founder and Executive Director, Apps for Change"
+            "type": "quote",
+            "text": "“So many relationships today feel transactional. I built Care About You because I believe people would benefit from simple reminders to do kind things for others and for themselves. Small acts, done often, can change how we feel about each other and about ourselves.”",
+            "cite": "— Sam, Founder and Executive Director, Apps for Change"
           }
         ]
       },
@@ -375,29 +365,76 @@
             "text": "Care About You launches in 2027. Here's how to get involved before then:"
           },
           {
-            "type": "list",
-            "items": [
-              {
-                "text": "Get launch updates. We'll let you know the moment it's available.",
-                "linkText": "Tell me when it launches",
-                "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Care%20About%20You"
-              },
-              {
-                "text": "Become a private tester. Try it early and help us make it better.",
-                "linkText": "Invite me to test",
-                "href": "mailto:info@appsforchange.org?subject=Private%20Tester%3A%20Care%20About%20You"
-              },
-              {
-                "text": "Join a focus group. Share what you'd want from a kindness app.",
-                "linkText": "I'm interested",
-                "href": "mailto:info@appsforchange.org?subject=Focus%20Group%3A%20Care%20About%20You"
-              },
-              {
-                "text": "See it at a town hall. We'll show Care About You at a virtual community town hall in 2027, where you can share feedback and your own app ideas.",
-                "linkText": "Sign me up",
-                "href": "mailto:sam@appsforchange.org?subject=Town%20Hall%3A%20Care%20About%20You"
-              }
-            ]
+            "type": "h3",
+            "text": "Get launch updates"
+          },
+          {
+            "type": "p",
+            "text": "We'll let you know the moment it's available."
+          },
+          {
+            "type": "link",
+            "text": "Tell me when it launches",
+            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Care%20About%20You"
+          },
+          {
+            "type": "h3",
+            "text": "Become a private tester"
+          },
+          {
+            "type": "p",
+            "text": "Try it early and help us make it better."
+          },
+          {
+            "type": "link",
+            "text": "Invite me to test",
+            "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Care%20About%20You"
+          },
+          {
+            "type": "h3",
+            "text": "Join a focus group"
+          },
+          {
+            "type": "p",
+            "text": "Share what you'd want from a kindness app."
+          },
+          {
+            "type": "link",
+            "text": "I'm interested",
+            "href": "mailto:sam@appsforchange.org?subject=Focus%20Group%3A%20Care%20About%20You"
+          },
+          {
+            "type": "h3",
+            "text": "See it at a town hall"
+          },
+          {
+            "type": "p",
+            "text": "We'll show Care About You at a virtual community town hall in 2027, where you can share feedback and your own app ideas."
+          },
+          {
+            "type": "link",
+            "text": "Sign me up",
+            "href": "mailto:sam@appsforchange.org?subject=Town%20Hall%3A%20Care%20About%20You"
+          }
+        ]
+      },
+      {
+        "heading": "Questions",
+        "blocks": [
+          {
+            "type": "faq",
+            "question": "How much does Care About You cost?",
+            "text": "Nothing, now or later. It's free because we're a nonprofit funded by donations, not by our users."
+          },
+          {
+            "type": "faq",
+            "question": "When can I download it?",
+            "text": "Care About You launches in 2027. Sign up above to be the first to know, or join us as a private tester."
+          },
+          {
+            "type": "faq",
+            "question": "Will the people I add know they're in the app?",
+            "text": "No. Care About You isn't a social network, and it never contacts the people on your list. Only you can see your people, plans, and notes."
           }
         ]
       }
@@ -414,11 +451,11 @@
     "actions": [
       {
         "text": "Get launch updates",
-        "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Beat%20the%20Craving"
+        "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Beat%20the%20Craving"
       },
       {
         "text": "Become a private tester",
-        "href": "mailto:info@appsforchange.org?subject=Private%20Tester%3A%20Beat%20the%20Craving",
+        "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Beat%20the%20Craving",
         "secondary": true
       }
     ],
@@ -591,7 +628,7 @@
           {
             "type": "link",
             "text": "Invite me to test",
-            "href": "mailto:info@appsforchange.org?subject=Private%20Tester%3A%20Beat%20the%20Craving"
+            "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Beat%20the%20Craving"
           },
           {
             "type": "h3",
@@ -604,7 +641,7 @@
           {
             "type": "link",
             "text": "I'm interested",
-            "href": "mailto:info@appsforchange.org?subject=Focus%20Group%3A%20Beat%20the%20Craving"
+            "href": "mailto:sam@appsforchange.org?subject=Focus%20Group%3A%20Beat%20the%20Craving"
           },
           {
             "type": "h3",
@@ -617,7 +654,7 @@
           {
             "type": "link",
             "text": "Tell me when it launches",
-            "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Beat%20the%20Craving"
+            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Beat%20the%20Craving"
           }
         ]
       },
@@ -655,7 +692,37 @@
     "headline": "Know what to say when it matters most.",
     "body": "Speaking up for yourself isn't always easy, especially with a doctor, a landlord, a boss, or a room full of professionals making decisions about your life. Advocate's Compass helps you learn the skills, find the words, and walk in prepared.",
     "label": "Advocate's Compass · Coming 2027",
+    "tagline": "Free. No ads. Never sold. Built by a nonprofit, for you.",
+    "actions": [
+      {
+        "text": "Get launch updates",
+        "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Advocate%27s%20Compass"
+      },
+      {
+        "text": "Become a private tester",
+        "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Advocate%27s%20Compass",
+        "secondary": true
+      }
+    ],
     "sections": [
+      {
+        "heading": "Sound familiar?",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "You walk into an appointment knowing what you need, then freeze when it's your turn to talk.",
+              "Everyone in the meeting seems to know the rules except you.",
+              "You got a denial letter, and you're not sure what to ask or who to call.",
+              "You agreed to a plan in a meeting, then realized later it wasn't what you wanted."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "You don't need to become an expert. You need the right words and a plan before you walk in. That's what Advocate's Compass is for."
+          }
+        ]
+      },
       {
         "heading": "Who it's for",
         "blocks": [
@@ -673,7 +740,6 @@
             "items": [
               "Learn at your own pace. Short lessons on knowing your rights, communicating clearly, and preparing for the conversations that matter.",
               "Practice real situations. Work through common scenarios so you feel ready when they happen.",
-              "Find the words with Advocate Now. Describe your situation, and AI writes a script you can use: what to say, what to ask, and how to follow up. Edit it until it sounds like you.",
               "Prepare for meetings. Keep track of upcoming meetings and list what you want to say and ask.",
               "Take notes and follow up. Write down what was decided, who will do what, and what happens next.",
               "See your progress. Track the lessons you've finished and the skills you've built."
@@ -698,7 +764,7 @@
         ]
       },
       {
-        "heading": "Why it's different",
+        "heading": "Why we built Advocate's Compass",
         "blocks": [
           {
             "type": "p",
@@ -707,11 +773,25 @@
         ]
       },
       {
-        "heading": "About the AI",
+        "heading": "Free for good. Private for good.",
         "blocks": [
           {
             "type": "p",
-            "text": "Advocate Now uses AI to write scripts. When you ask for one, what you type is sent to our AI service provider to create it. It's never sold or used for ads. Scripts are a starting point. You know your situation best."
+            "text": "Advocate's Compass is made by Apps for Change, a Minnesota 501(c)(3) nonprofit. We don't sell subscriptions, run ads, or sell your data, and we never will."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Free. No trials, no premium tier, no paywall.",
+              "No ads. Ever.",
+              "Never sold. What you enter is stored securely in your account and never sold, never used for ads, and never shared with employers, insurers, funders, or partner organizations.",
+              "Yours to control. You can delete your entries or your whole account at any time."
+            ]
+          },
+          {
+            "type": "link",
+            "text": "How we protect your data",
+            "href": "/your-data"
           }
         ]
       },
@@ -721,16 +801,92 @@
           {
             "type": "p",
             "text": "Advocate's Compass offers general education and practice tools, not legal advice. For legal questions, talk with a lawyer or a legal aid organization."
+          }
+        ]
+      },
+      {
+        "heading": "Be one of the first",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Advocate's Compass launches in 2027 on iPhone and Android. Here's how to get involved before then:"
+          },
+          {
+            "type": "h3",
+            "text": "See it live at a town hall"
+          },
+          {
+            "type": "p",
+            "text": "We'll unveil Advocate's Compass at one of our 2027 virtual community town halls. Come see it, ask questions, and share ideas that shape what we build."
           },
           {
             "type": "link",
-            "text": "How we protect your data",
-            "href": "/your-data"
+            "text": "Save me a spot",
+            "href": "mailto:sam@appsforchange.org?subject=Town%20Hall%3A%20Advocate%27s%20Compass"
+          },
+          {
+            "type": "h3",
+            "text": "Become a private tester"
+          },
+          {
+            "type": "p",
+            "text": "Try Advocate's Compass before launch and help us make it better."
           },
           {
             "type": "link",
-            "text": "Tell me when Advocate's Compass launches",
-            "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Advocate%27s%20Compass"
+            "text": "Invite me to test",
+            "href": "mailto:sam@appsforchange.org?subject=Private%20Tester%3A%20Advocate%27s%20Compass"
+          },
+          {
+            "type": "h3",
+            "text": "Join a focus group"
+          },
+          {
+            "type": "p",
+            "text": "Tell us about the conversations that are hardest for you. Your experience shapes the app."
+          },
+          {
+            "type": "link",
+            "text": "I'm interested",
+            "href": "mailto:sam@appsforchange.org?subject=Focus%20Group%3A%20Advocate%27s%20Compass"
+          },
+          {
+            "type": "h3",
+            "text": "Get launch updates"
+          },
+          {
+            "type": "p",
+            "text": "We'll let you know the moment it's available."
+          },
+          {
+            "type": "link",
+            "text": "Tell me when it launches",
+            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Advocate%27s%20Compass"
+          }
+        ]
+      },
+      {
+        "heading": "Questions",
+        "blocks": [
+          {
+            "type": "faq",
+            "question": "How much does Advocate's Compass cost?",
+            "text": "Nothing, now or later. It's free because we're a nonprofit funded by donations, not by our users."
+          },
+          {
+            "type": "faq",
+            "question": "When can I download it?",
+            "text": "Advocate's Compass launches in 2027. Sign up above to be the first to know, or join us as a private tester."
+          },
+          {
+            "type": "faq",
+            "question": "Is this legal advice?",
+            "text": "No. Advocate's Compass offers general education and practice tools. For legal questions, talk with a lawyer or a legal aid organization."
+          },
+          {
+            "type": "faq",
+            "question": "Does it use AI?",
+            "text": "No. Advocate's Compass doesn't use AI."
           }
         ]
       }
@@ -793,7 +949,7 @@
                 "Advocate's Compass",
                 "Yes",
                 "Your account, on our secure cloud servers",
-                "Yes, for Advocate Now scripts"
+                "No"
               ]
             ]
           },
@@ -827,15 +983,6 @@
           {
             "type": "p",
             "text": "Your information is encrypted while it travels between your device and our servers. Access is limited to the few people who operate and support the apps."
-          }
-        ]
-      },
-      {
-        "heading": "About AI",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Only one app uses AI, and only when you ask. In Advocate's Compass, asking Advocate Now for a script sends what you type to our AI service provider. Goal Getter, Care About You, and Beat the Craving don't use AI at all."
           }
         ]
       },
@@ -898,11 +1045,29 @@
   {
     "slug": "town-halls",
     "title": "Quarterly Community Town Halls | Apps for Change",
-    "description": "Starting in early 2027, join our free quarterly virtual town halls to preview new features, share app ideas, and help shape what we build.",
+    "description": "Join our free quarterly virtual town halls, starting February 17, 2027, to preview new features, share app ideas, and help shape what we build.",
     "headline": "You help decide what we build.",
-    "body": "Starting in early 2027, we'll host a free virtual town hall every quarter. It's your chance to see what's coming, share your ideas, and talk directly with the people building the apps.",
+    "body": "Starting February 17, 2027, we'll host a free virtual town hall every quarter. It's your chance to see what's coming, share your ideas, and talk directly with the people building the apps.",
     "label": "",
     "sections": [
+      {
+        "heading": "2027 dates",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "All town halls are on Wednesdays, from 7 to 8 p.m. Central Time, on Google Meet."
+          },
+          {
+            "type": "list",
+            "items": [
+              "February 17",
+              "May 19",
+              "August 18",
+              "November 17"
+            ]
+          }
+        ]
+      },
       {
         "heading": "What happens at a town hall",
         "blocks": [
@@ -932,7 +1097,7 @@
             "type": "list",
             "items": [
               "Email sam@appsforchange.org with \"Town Hall\" in the subject line.",
-              "We'll send you the date and a Google Meet link.",
+              "We'll send you the Google Meet link.",
               "Join from your phone or computer."
             ]
           },
@@ -972,7 +1137,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Our free quarterly virtual town halls start in early 2027. Bring your questions and ideas."
+            "text": "Our free quarterly virtual town halls start Wednesday, February 17, 2027, from 7 to 8 p.m. Central Time. Bring your questions and ideas."
           },
           {
             "type": "link",
@@ -991,7 +1156,7 @@
           {
             "type": "link",
             "text": "Send an idea",
-            "href": "mailto:info@appsforchange.org?subject=App%20idea"
+            "href": "mailto:sam@appsforchange.org?subject=App%20idea"
           }
         ]
       },
@@ -1005,7 +1170,7 @@
           {
             "type": "link",
             "text": "Add me to the tester list",
-            "href": "mailto:info@appsforchange.org?subject=Beta%20tester"
+            "href": "mailto:sam@appsforchange.org?subject=Beta%20tester"
           }
         ]
       },
@@ -1019,7 +1184,7 @@
           {
             "type": "link",
             "text": "I'm interested",
-            "href": "mailto:info@appsforchange.org?subject=Focus%20group"
+            "href": "mailto:sam@appsforchange.org?subject=Focus%20group"
           }
         ]
       },
@@ -1044,7 +1209,7 @@
           {
             "type": "link",
             "text": "Volunteer with us",
-            "href": "mailto:info@appsforchange.org?subject=Volunteer"
+            "href": "mailto:sam@appsforchange.org?subject=Volunteer"
           }
         ]
       },
@@ -1058,7 +1223,7 @@
           {
             "type": "link",
             "text": "Start a conversation",
-            "href": "mailto:info@appsforchange.org?subject=Partnership"
+            "href": "mailto:sam@appsforchange.org?subject=Partnership"
           }
         ]
       },
@@ -1085,7 +1250,7 @@
           },
           {
             "type": "p",
-            "text": "Questions? Email info@appsforchange.org. We reply within two business days."
+            "text": "Questions? Email sam@appsforchange.org. We reply within two business days."
           }
         ]
       }
@@ -1109,23 +1274,23 @@
         ]
       },
       {
-        "heading": "Why I started Apps for Change",
+        "heading": "Why we started Apps for Change",
         "blocks": [
           {
             "type": "p",
-            "text": "\"I started Apps for Change because it was the most realistic way for me to make a difference in my community."
+            "text": "We started Apps for Change to give the world a free gift with no strings attached."
           },
           {
             "type": "p",
-            "text": "Before this, I spent years in Minnesota human services, working alongside people navigating disability, recovery, and complex support systems. I saw how often people needed simple, practical tools to plan their own lives and speak up for themselves."
+            "text": "Our founder and executive director, Sam Taylor, was inspired by his experiences in transformational settings. He wanted to give people what he was so graciously given: a chance for change."
           },
           {
             "type": "p",
-            "text": "I want people to have a free app that can help them improve their life. No strings attached.\""
+            "text": "Whether they need help in the workplace, at home, or in their community, our apps help participants advocate for themselves, set and achieve goals, maintain their abstinence, or plan and do acts of kindness for themselves or others. There’s an app for everybody."
           },
           {
             "type": "p",
-            "text": "— Sam, Founder and Executive Director"
+            "text": "What started as a series of worksheets for a group Sam Taylor was leading became a nonprofit mobile app development company that gives people the tools right on their phones to use whenever and wherever they want."
           }
         ]
       },
@@ -1134,7 +1299,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Apps for Change began as a personal development framework built around eight areas of a balanced life: relationships, purpose, physical health, learning, service, environment, emotional well-being, and finances. What started as worksheets grew into digital tools."
+            "text": "Apps for Change began as a personal development framework built around eight areas of a balanced life: relationships, purpose, physical health, learning, service, environment, emotional well-being, and finances."
           },
           {
             "type": "p",
@@ -1174,7 +1339,7 @@
           },
           {
             "type": "p",
-            "text": "Our bylaws, policies, and financial information are available on request at info@appsforchange.org."
+            "text": "Our bylaws, policies, and financial information are available on request at sam@appsforchange.org."
           }
         ]
       }
@@ -1213,7 +1378,7 @@
             "type": "list",
             "items": [
               "Free forever, by design. We're a nonprofit with no owners, so we have no reason to sell data, show ads, or upsell. The promise is built into our structure.",
-              "Shaped by the people we serve. Our bylaws require that input from our quarterly community town halls, starting in early 2027, goes to our Board.",
+              "Shaped by the people we serve. Our bylaws require that input from our quarterly community town halls, starting February 17, 2027, goes to our Board.",
               "Grounded in human services. Our founder brings years of experience in Minnesota human services, working alongside people navigating disability and recovery.",
               "Lean and practical. Free apps cost very little to share with one more person, so support goes further. We grow through community and referrals, not paid ads."
             ]
@@ -1241,8 +1406,11 @@
             "type": "list",
             "items": [
               "Launch all four apps on the Apple App Store and Google Play",
-              "Begin quarterly virtual town halls in early 2027",
-              "Hold at least three community focus groups"
+              "Reach 1,000 downloads across our live apps (stretch goal: 2,500)",
+              "Hold four quarterly virtual town halls, starting February 17",
+              "Hold four community focus groups, one for each app",
+              "Have disabled testers review each app before it launches",
+              "Form two partnerships, one with a recovery organization and one with a disability advocacy organization"
             ]
           }
         ]
@@ -1252,7 +1420,24 @@
         "blocks": [
           {
             "type": "p",
-            "text": "We'll report on apps launched, people using the apps, town halls held, and community ideas brought to the Board and built into the apps. We report totals only, never anyone's personal entries."
+            "text": "We track each app's reach, use, and one core outcome, such as feeling prepared for meetings or managing cravings. We review the numbers with our Board every quarter and publish an annual impact report starting in 2028. We report totals only, never anyone's personal entries."
+          },
+          {
+            "type": "documents",
+            "documents": [
+              {
+                "title": "Measurement and Evaluation Plan",
+                "text": "How we measure each app’s reach, use, and outcomes, and how we report results.",
+                "href": "/documents/afc-measurement-evaluation-plan-2027.pdf",
+                "format": "PDF"
+              },
+              {
+                "title": "Impact Measures",
+                "text": "The five short checks we wrote to measure our impact.",
+                "href": "/documents/afc-impact-measures.pdf",
+                "format": "PDF"
+              }
+            ]
           }
         ]
       },
@@ -1284,7 +1469,7 @@
           {
             "type": "link",
             "text": "Request the funder packet",
-            "href": "mailto:info@appsforchange.org?subject=Funder%20packet%20request"
+            "href": "mailto:sam@appsforchange.org?subject=Funder%20packet%20request"
           },
           {
             "type": "p",
@@ -1298,8 +1483,8 @@
     "slug": "transparency",
     "title": "Transparency & Updates | Apps for Change",
     "description": "Apps for Change governance documents, policies, IRS filing requests, and organizational updates.",
-    "label": "Transparency & Updates",
-    "headline": "Transparency",
+    "label": "",
+    "headline": "Transparency & Updates",
     "body": "Governance documents, policies, and organizational updates.",
     "sections": [
       {
@@ -1320,7 +1505,7 @@
         ]
       },
       {
-        "heading": "Governance Documents",
+        "heading": "Policies",
         "blocks": [
           {
             "type": "documents",
@@ -1342,13 +1527,17 @@
                 "text": "How our apps collect, store, and protect your information.",
                 "href": "/documents/afc-privacy-policy.pdf",
                 "format": "PDF"
-              },
-              {
-                "title": "Business Plan Summary",
-                "text": "Funder-facing business plan.",
-                "href": "/documents/afc-business-plan-summary-2027.pdf",
-                "format": "PDF"
-              },
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Plans and impact",
+        "blocks": [
+          {
+            "type": "documents",
+            "documents": [
               {
                 "title": "Program Logic Models",
                 "text": "How each of our four programs is designed to create change, and how we’ll measure it.",
@@ -1372,30 +1561,16 @@
         ]
       },
       {
-        "heading": "Bylaws",
+        "heading": "Request a document",
         "blocks": [
           {
             "type": "p",
-            "text": "To request a copy of any document, email info@appsforchange.org."
+            "text": "Our bylaws and IRS filings, including our IRS determination letter, are available on request. Email sam@appsforchange.org."
           },
           {
             "type": "link",
             "text": "Request a document",
-            "href": "mailto:info@appsforchange.org?subject=Document%20request"
-          }
-        ]
-      },
-      {
-        "heading": "IRS Filings",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "To request a copy of any document, email info@appsforchange.org."
-          },
-          {
-            "type": "link",
-            "text": "Request a document",
-            "href": "mailto:info@appsforchange.org?subject=Document%20request"
+            "href": "mailto:sam@appsforchange.org?subject=Document%20request"
           }
         ]
       },
@@ -1404,19 +1579,19 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Last updated: November 2026"
+            "text": "Last updated: December 2026"
           },
           {
             "type": "list",
             "items": [
-              "Want to test early? Private tester spots are opening for upcoming apps. Email info@appsforchange.org.",
-              "Google Ad Grants. AFC was approved for Google Ad Grants. (11/26)",
-              "Four apps in beta. Advocate’s Compass, Goal Getter, Care About You, and Beat the Craving are all in development and testing. (10/26)",
-              "2027 launches. Advocate’s Compass launches first, followed by Goal Getter, Care About You, and Beat the Craving. (10/26)",
-              "Town halls begin in 2027. Our quarterly virtual town halls start in Q1 2027. Each one will preview an app and gather your ideas. To get an invite, email sam@appsforchange.org. (10/26)",
-              "Google for Nonprofits. AFC was approved for Google for Nonprofits. (9/26)",
-              "EIN received. (2/26)",
-              "IRS determination letter received. (2/26)"
+              "Town hall dates set. Our 2027 quarterly virtual town halls are Wednesdays, February 17, May 19, August 18, and November 17, from 7 to 8 p.m. Central Time on Google Meet. Each one previews an app and gathers your ideas. To get the Meet link, email sam@appsforchange.org. (Dec 2026)",
+              "Google Ad Grants. AFC was approved for Google Ad Grants. (Nov 2026)",
+              "Measurement plan published. Our Measurement and Evaluation Plan and Impact Measures explain how we’ll track each app’s reach, use, and outcomes. (Oct 2026)",
+              "Four apps in development. Advocate’s Compass, Goal Getter, Care About You, and Beat the Craving are all in development and testing. (Oct 2026)",
+              "2027 launch schedule. Advocate’s Compass launches first, in April, followed by Goal Getter in mid-September, Care About You by November 13, and Beat the Craving in early December. (Oct 2026)",
+              "Google for Nonprofits. AFC was approved for Google for Nonprofits. (Sep 2026)",
+              "EIN received. (Feb 2026)",
+              "IRS determination letter received. (Feb 2026)"
             ]
           }
         ]
@@ -1458,9 +1633,6 @@
                 "Helps pay for the legal and privacy review behind our promise to protect your data"
               ]
             ]
-          },
-          {
-            "type": "donate"
           }
         ]
       },
@@ -1470,6 +1642,9 @@
           {
             "type": "p",
             "text": "Monthly gifts give us steady support we can plan around. A broad base of everyday donors also makes our nonprofit stronger."
+          },
+          {
+            "type": "donate"
           }
         ]
       },
@@ -1549,7 +1724,7 @@
           {
             "type": "faq-link",
             "text": "All four apps are coming to iPhone and Android in 2027. Get launch updates",
-            "href": "mailto:info@appsforchange.org?subject=Launch%20updates",
+            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates",
             "question": "When can I download the apps?"
           },
           {
@@ -1575,8 +1750,8 @@
           },
           {
             "type": "faq",
-            "question": "Which apps use AI?",
-            "text": "Only Advocate's Compass, for Advocate Now scripts, and only when you ask for one. Goal Getter, Care About You, and Beat the Craving don't use AI."
+            "question": "Do the apps use AI?",
+            "text": "No. None of our four apps uses AI."
           },
           {
             "type": "faq",
@@ -1600,14 +1775,14 @@
           },
           {
             "type": "faq-link",
-            "text": "Email info@appsforchange.org, or bring it to a town hall",
+            "text": "Email sam@appsforchange.org, or bring it to a town hall",
             "href": "/town-halls",
             "question": "I have an app idea. Where do I send it?"
           },
           {
             "type": "faq",
             "question": "Can my organization use your apps?",
-            "text": "We'd love to talk. Email info@appsforchange.org."
+            "text": "We'd love to talk. Email sam@appsforchange.org."
           },
           {
             "type": "crisis"
