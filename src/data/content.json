@@ -1469,7 +1469,7 @@
           {
             "type": "link",
             "text": "Request the funder packet",
-            "href": "mailto:info@appsforchange.org?subject=Funder%20packet%20request"
+            "href": "mailto:sam@appsforchange.org?subject=Funder%20packet%20request"
           },
           {
             "type": "p",
