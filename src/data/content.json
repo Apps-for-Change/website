@@ -47,7 +47,7 @@
     "actions": [
       {
         "text": "Get launch updates",
-        "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Goal%20Getter"
+        "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Goal%20Getter"
       },
       {
         "text": "Become a private tester",
@@ -222,7 +222,7 @@
           {
             "type": "link",
             "text": "Tell me when it launches",
-            "href": "mailto:info@appsforchange.org?subject=Launch%20updates%3A%20Goal%20Getter"
+            "href": "mailto:sam@appsforchange.org?subject=Launch%20updates%3A%20Goal%20Getter"
           }
         ]
       },
