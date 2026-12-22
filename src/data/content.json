@@ -740,7 +740,6 @@
             "items": [
               "Learn at your own pace. Short lessons on knowing your rights, communicating clearly, and preparing for the conversations that matter.",
               "Practice real situations. Work through common scenarios so you feel ready when they happen.",
-              "Find the words with Advocate Now. Describe your situation, and AI writes a script you can use: what to say, what to ask, and how to follow up. Edit it until it sounds like you.",
               "Prepare for meetings. Keep track of upcoming meetings and list what you want to say and ask.",
               "Take notes and follow up. Write down what was decided, who will do what, and what happens next.",
               "See your progress. Track the lessons you've finished and the skills you've built."
@@ -788,14 +787,6 @@
               "Never sold. What you enter is stored securely in your account and never sold, never used for ads, and never shared with employers, insurers, funders, or partner organizations.",
               "Yours to control. You can delete your entries or your whole account at any time."
             ]
-          },
-          {
-            "type": "h3",
-            "text": "About the AI"
-          },
-          {
-            "type": "p",
-            "text": "Advocate Now uses AI to write scripts. When you ask for one, what you type is sent to our AI service provider to create it. It's never sold or used for ads. Scripts are a starting point. You know your situation best."
           },
           {
             "type": "link",
@@ -894,8 +885,8 @@
           },
           {
             "type": "faq",
-            "question": "Do I have to use the AI?",
-            "text": "No. The lessons, practice scenarios, meeting prep, and notes work without it. Advocate Now only uses AI when you ask it to write a script."
+            "question": "Does it use AI?",
+            "text": "No. Advocate's Compass doesn't use AI."
           }
         ]
       }
@@ -1759,8 +1750,8 @@
           },
           {
             "type": "faq",
-            "question": "Which apps use AI?",
-            "text": "Only Advocate's Compass, for Advocate Now scripts, and only when you ask for one. Goal Getter, Care About You, and Beat the Craving don't use AI."
+            "question": "Do the apps use AI?",
+            "text": "No. None of our four apps uses AI."
           },
           {
             "type": "faq",
