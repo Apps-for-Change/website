@@ -1623,9 +1623,6 @@
                 "Helps pay for the legal and privacy review behind our promise to protect your data"
               ]
             ]
-          },
-          {
-            "type": "donate"
           }
         ]
       },
@@ -1635,6 +1632,9 @@
           {
             "type": "p",
             "text": "Monthly gifts give us steady support we can plan around. A broad base of everyday donors also makes our nonprofit stronger."
+          },
+          {
+            "type": "donate"
           }
         ]
       },
