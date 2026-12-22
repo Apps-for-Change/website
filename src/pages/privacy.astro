@@ -24,8 +24,8 @@ import Footer from "../components/Footer.astro";
         <li>We never share your entries with employers, insurers, funders, or partner organizations.</li>
         <li>Your entries are stored securely in your account in the cloud, so they’re there when you get a new phone.</li>
         <li>Our team doesn’t read your entries, except to help with a support request you send us, when the law requires it, or to investigate a security problem.</li>
-        <li>Only one app uses AI, and only when you ask: Advocate’s Compass writes a script when you request one.</li>
-        <li>Surveys, reminder emails, calendar access, and AI are all optional.</li>
+        <li>None of our apps uses AI.</li>
+        <li>Surveys, reminder emails, and calendar access are all optional.</li>
         <li>You can delete any entry, or your whole account, at any time.</li>
       </ul>
     </section>
@@ -68,7 +68,7 @@ import Footer from "../components/Footer.astro";
             <tr><td>Goal Getter</td><td>No</td><td>Calendar, to add the steps you choose; notifications, for reminders</td></tr>
             <tr><td>Care About You</td><td>No</td><td>Calendar, to add the plans you choose</td></tr>
             <tr><td>Beat the Craving</td><td>No</td><td>Nothing. It never sends notifications.</td></tr>
-            <tr><td>Advocate’s Compass</td><td>Only when you ask Advocate Now for a script</td><td>Notifications</td></tr>
+            <tr><td>Advocate’s Compass</td><td>No</td><td>Notifications</td></tr>
           </tbody>
         </table>
       </div>
@@ -120,10 +120,10 @@ import Footer from "../components/Footer.astro";
       <p class="mb-2">
         Advocate’s Compass stores what you learn and the plans you make to speak up for yourself. This may
         include lessons and practice you’ve finished, upcoming meetings, what you want to say and ask, notes
-        on what was decided and who will do what, and your Advocate Now requests and scripts.
+        on what was decided and who will do what.
       </p>
       <ul class="list-disc pl-6 mb-4 space-y-1">
-        <li><strong>Advocate Now (optional AI).</strong> When you ask Advocate Now for a script, we send what you type to our AI provider to write it. Nothing is sent unless you ask. See Section 5.</li>
+        <li><strong>No AI.</strong> Advocate’s Compass has no AI features, so your entries are never sent to an AI provider.</li>
         <li><strong>Personal by nature.</strong> Notes about health, disability, services and benefits, housing, work, or a child’s school can be sensitive. We protect them that way. See Section 8.</li>
       </ul>
 
@@ -175,7 +175,7 @@ import Footer from "../components/Footer.astro";
       <ul class="list-disc pl-6 mb-4 space-y-1">
         <li>Create and manage your account and let you sign in</li>
         <li>Store your entries securely and make them available on your devices</li>
-        <li>Provide the features you choose, such as calendar plans, reminders, the emails you turn on, and the scripts you ask Advocate Now to write</li>
+        <li>Provide the features you choose, such as calendar plans, reminders, and the emails you turn on</li>
         <li>Fix bugs, improve our apps, and keep our services secure</li>
         <li>Answer your questions and support requests</li>
         <li>Send the launch updates, newsletters, town hall details, and other messages you ask for</li>
@@ -201,29 +201,9 @@ import Footer from "../components/Footer.astro";
     </section>
 
     <section class="mb-10">
-      <h2 class="text-xl sm:text-2xl mb-3">5. How Our AI Feature Works</h2>
-      <p class="mb-4">Only one of our apps has an AI feature, and it runs only when you ask.</p>
-      <div class="table-scroll mb-4" tabindex="0" role="region" aria-label="How our AI feature works">
-        <table>
-          <thead>
-            <tr><th scope="col">App</th><th scope="col">When AI runs</th><th scope="col">What we send to our AI provider</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Advocate’s Compass</td><td>When you ask Advocate Now for a script</td><td>What you type to describe your situation</td></tr>
-            <tr><td>Goal Getter</td><td>Never</td><td>Nothing</td></tr>
-            <tr><td>Care About You</td><td>Never</td><td>Nothing</td></tr>
-            <tr><td>Beat the Craving</td><td>Never</td><td>Nothing</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <ul class="list-disc pl-6 space-y-1">
-        <li><strong>Who receives it.</strong> Our AI provider is Anthropic, the company that makes Claude. Your request goes through our app host to Anthropic, which uses it to write your script and send it back.</li>
-        <li><strong>Not used to train AI.</strong> Anthropic’s commercial terms don’t allow it to train its AI models on content sent through its services. Our app host doesn’t keep what you send or use it to train AI, either.</li>
-        <li><strong>Your choice.</strong> If you don’t ask Advocate Now for a script, nothing is sent to our AI provider.</li>
-        <li><strong>Share only what’s needed.</strong> Leave out details the AI doesn’t need, like last names, diagnoses, ID numbers (such as a Social Security or Medicaid number), account numbers, or case numbers.</li>
-        <li><strong>AI can make mistakes.</strong> Scripts are a starting point. You know your situation best.</li>
-        <li><strong>No AI elsewhere without notice.</strong> Before any of our other apps uses AI, we’ll update this policy and tell you, and the AI will run only when you ask.</li>
-      </ul>
+      <h2 class="text-xl sm:text-2xl mb-3">5. Artificial Intelligence (AI)</h2>
+      <p class="mb-4">None of our apps uses AI. Goal Getter, Care About You, Beat the Craving, and Advocate’s Compass never send your entries to an AI provider, and we never use your entries to train AI.</p>
+      <p>Before any of our apps uses AI, we’ll update this policy and tell you first, and the AI will run only when you ask.</p>
     </section>
 
     <section class="mb-10">
@@ -243,7 +223,6 @@ import Footer from "../components/Footer.astro";
           </thead>
           <tbody>
             <tr><td>Our app host (app.specular.dev)</td><td>Runs our apps’ servers, database, and account sign-in, and sends the app emails you turn on</td><td>Account information, app content, survey answers, and log information</td></tr>
-            <tr><td>Anthropic</td><td>Writes the Advocate Now scripts you ask for</td><td>Only what you type into an Advocate Now request (Section 5)</td></tr>
             <tr><td>Google (Google Workspace for Nonprofits)</td><td>Runs our email, our forms, and our town hall video meetings on Google Meet</td><td>Messages and form responses you send us, and your name and email address when you join a town hall</td></tr>
             <tr><td>Our newsletter service, Brevo</td><td>Sends our newsletter and launch updates</td><td>Your email address, and your first name if you give it</td></tr>
             <tr><td>Stripe</td><td>Processes donations on our website</td><td>The payment and contact details you enter when you donate</td></tr>
@@ -322,8 +301,7 @@ import Footer from "../components/Footer.astro";
       <p>
         We use this information only to run the app for you and, in totals that can’t identify anyone, to
         measure our impact. We never sell it, use it for advertising, or share it with partner organizations,
-        funders, employers, or insurers. Beat the Craving entries are never sent to an AI provider. From
-        Advocate’s Compass, only what you type into an Advocate Now request is sent, and only when you ask.
+        funders, employers, or insurers. None of our apps sends your entries to an AI provider.
       </p>
     </section>
 
@@ -396,7 +374,6 @@ import Footer from "../components/Footer.astro";
         <li><strong>Calendar.</strong> Turn off calendar access at any time in your phone’s settings.</li>
         <li><strong>App emails.</strong> Turn reminder and milestone emails off at any time in the app.</li>
         <li><strong>Surveys.</strong> Answer them only if you want to.</li>
-        <li><strong>AI.</strong> Use Advocate Now only if you want to. Nothing goes to our AI provider unless you ask.</li>
         <li><strong>Newsletter and other emails from us.</strong> Unsubscribe with the link in any newsletter, or ask us to stop sending launch updates or other messages at any time, and we will.</li>
       </ul>
     </section>
@@ -425,7 +402,7 @@ import Footer from "../components/Footer.astro";
       <h2 class="text-xl sm:text-2xl mb-3">15. Changes to This Policy</h2>
       <p>
         We may update this policy from time to time. When we do, we’ll change the effective date at the top.
-        If we make a significant change, such as adding AI to another app, adding a new kind of service
+        If we make a significant change, such as adding AI to any app, adding a new kind of service
         provider, or adding a new way of sharing information, we’ll tell you in the app or by email before it
         takes effect. We won’t use information we’ve already collected in a materially different way without
         your consent.
